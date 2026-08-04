@@ -1,0 +1,72 @@
+<svg viewBox="0 0 600 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="foldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a3d"/>
+      <stop offset="55%" stop-color="#ff3d9a"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="hingeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a3d"/>
+      <stop offset="50%" stop-color="#ff3d9a"/>
+      <stop offset="100%" stop-color="#22e5ff"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a3d"/>
+      <stop offset="50%" stop-color="#ff8a3d"/>
+      <stop offset="100%" stop-color="#ff3d9a"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20242f"/>
+      <stop offset="100%" stop-color="#0c0e16"/>
+    </linearGradient>
+    <radialGradient id="glowRadial" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3d9a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff3d9a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="blurGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="600" height="520" fill="#000000"/>
+
+  <ellipse cx="300" cy="430" rx="200" ry="26" fill="url(#glowRadial)" filter="url(#blurSoft)"/>
+
+  <circle cx="470" cy="90" r="90" fill="url(#glowRadial)" filter="url(#blurSoft)" opacity="0.5"/>
+  <circle cx="120" cy="120" r="70" fill="url(#glowRadial)" filter="url(#blurSoft)" opacity="0.35"/>
+
+  <g transform="translate(300,260) rotate(-6)">
+    <g transform="translate(-160,-150)">
+      <rect x="0" y="0" width="150" height="300" rx="20" fill="url(#panelGrad)" stroke="#2a2f3d" stroke-width="2"/>
+      <rect x="14" y="16" width="122" height="268" rx="10" fill="#05060a"/>
+      <rect x="14" y="16" width="122" height="268" rx="10" fill="url(#screenGrad)" opacity="0.16"/>
+      <circle cx="75" cy="150" r="46" fill="none" stroke="url(#screenGrad)" stroke-width="6" opacity="0.55"/>
+      <circle cx="75" cy="150" r="20" fill="url(#screenGrad)" opacity="0.75"/>
+    </g>
+
+    <g transform="translate(10,-160)">
+      <rect x="0" y="0" width="150" height="300" rx="20" fill="url(#panelGrad)" stroke="#2a2f3d" stroke-width="2"/>
+      <rect x="14" y="16" width="122" height="268" rx="10" fill="#05060a"/>
+      <rect x="14" y="16" width="122" height="268" rx="10" fill="url(#screenGrad)" opacity="0.10"/>
+      <circle cx="75" cy="60" r="4" fill="#5c6478"/>
+      <rect x="30" y="200" width="90" height="8" rx="4" fill="url(#screenGrad)" opacity="0.5"/>
+      <rect x="30" y="220" width="60" height="8" rx="4" fill="url(#screenGrad)" opacity="0.35"/>
+    </g>
+
+    <rect x="-14" y="-160" width="8" height="300" rx="4" fill="url(#hingeGrad)" filter="url(#blurGlow)"/>
+    <rect x="-11" y="-160" width="2" height="300" rx="1" fill="#ffffff" opacity="0.6"/>
+  </g>
+
+  <g transform="translate(300,405)">
+    <rect x="-70" y="-58" width="140" height="116" rx="18" fill="url(#panelGrad)" stroke="#2a2f3d" stroke-width="2"/>
+    <rect x="-58" y="-46" width="116" height="92" rx="10" fill="#05060a"/>
+    <rect x="-58" y="-46" width="116" height="92" rx="10" fill="url(#foldGrad)" opacity="0.22"/>
+    <path d="M -14 -20 C 10 -30, 10 0, -14 10 C -34 20, -34 -8, -14 -20 Z" fill="url(#foldGrad)" opacity="0.85"/>
+    <circle cx="34" cy="28" r="9" fill="#0c0e16" stroke="#3a4256" stroke-width="2"/>
+  </g>
+
+  <text x="300" y="500" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="13" fill="#5c6478" letter-spacing="1">GALAXY Z FOLDABLE 8 SERIES</text>
+</svg>
